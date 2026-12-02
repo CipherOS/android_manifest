@@ -19,6 +19,7 @@
   <project path="bootable/recovery" name="android_bootable_recovery" groups="pdk" remote="cipher" />
 
   <!-- device repos -->
+  <project path="device/generic/common" name="android_device_generic_common" groups="pdk" remote="cipher" />
  <!--  <project path="device/cipher/sepolicy" name="android_device_cipher_sepolicy" remote="cipher" /> -->
 
   <!-- external repos -->

@@ -5,6 +5,9 @@
   <remove-project name="platform/build" />
   <remove-project name="platform/build/soong" />
 
+  <!-- device repos -->
+  <remove-project name="device/generic/common" />
+
   <!-- external repos -->
   <remove-project name="platform/external/mksh" />
 
