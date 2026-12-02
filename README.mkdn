@@ -24,7 +24,7 @@ repo sync -c --force-sync --optimized-fetch --no-tags --no-clone-bundle --prune 
 $ . build/envsetup.sh
 
 # Choose a target device 
-$ lunch cipher_($device_codename)-cp2a-userdebug
+$ lunch cipher_($device_codename)-cp4a-userdebug
 
 # Compile CipherOS 
 $ m bacon -j$(nproc --all)
