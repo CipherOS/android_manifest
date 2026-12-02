@@ -5,6 +5,9 @@
   <remove-project name="platform/build" />
   <remove-project name="platform/build/soong" />
 
+  <!-- external repos -->
+  <remove-project name="platform/external/mksh" />
+
   <!-- framework repos -->
   <remove-project name="platform/frameworks/base" />
   <remove-project name="platform/frameworks/native" />

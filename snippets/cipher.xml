@@ -21,6 +21,9 @@
   <!-- device repos -->
  <!--  <project path="device/cipher/sepolicy" name="android_device_cipher_sepolicy" remote="cipher" /> -->
 
+  <!-- external repos -->
+  <project path="external/mksh" name="android_external_mksh" groups="pdk" remote="cipher" />
+
   <!-- framework repos -->
   <project path="frameworks/base" name="plat_frameworks_base" groups="pdk-cw-fs,pdk-fs" remote="cipher" />
   <project path="frameworks/native" name="android_frameworks_native" groups="pdk" remote="cipher" />
