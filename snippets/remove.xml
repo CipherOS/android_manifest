@@ -15,6 +15,9 @@
   <remove-project name="platform/frameworks/base" />
   <remove-project name="platform/frameworks/native" />
 
+  <!-- system repos -->
+  <remove-project name="platform/system/sepolicy" />
+
   <!-- packages repos -->
   <remove-project name="platform/packages/apps/Settings" />
   <remove-project name="platform/packages/apps/ThemePicker" />
