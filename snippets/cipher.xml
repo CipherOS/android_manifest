@@ -35,6 +35,7 @@
 
   <!-- system repos -->
   <project path="system/sepolicy" name="android_system_sepolicy" groups="pdk" remote="cipher" />
+  <project path="system/update_engine" name="android_system_update_engine" groups="pdk" remote="cipher" />
 
   <!-- prebuilt repos -->
   <project path="prebuilts/tools-extras" name="android_prebuilts_tools-extras" remote="cipher" />

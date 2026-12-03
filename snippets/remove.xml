@@ -17,6 +17,7 @@
 
   <!-- system repos -->
   <remove-project name="platform/system/sepolicy" />
+  <remove-project name="platform/system/update_engine" />
 
   <!-- packages repos -->
   <remove-project name="platform/packages/apps/Settings" />
